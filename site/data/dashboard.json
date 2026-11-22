@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-18T12:01:40+00:00",
+  "generatedAt": "2026-11-22T11:47:16+00:00",
   "source": {
     "type": "public-google-sheet",
     "sheetId": "1ewUi24xgWh2FVODrjkP7OPzrvfHW7DrM",
@@ -6736,10 +6736,26 @@
     },
     {
       "date": "2026-11-18",
+      "dg": "DG1",
+      "runningHours": 311.38,
+      "fuelPercent": 15.0,
+      "fuelActual": 150.0,
+      "fuelAdded": 200.0
+    },
+    {
+      "date": "2026-11-18",
       "dg": "DG2",
       "runningHours": 191.2,
       "fuelPercent": 85.0,
       "fuelActual": 850.0,
+      "fuelAdded": 0
+    },
+    {
+      "date": "2026-11-18",
+      "dg": "DG3",
+      "runningHours": 308.13,
+      "fuelPercent": 55.0,
+      "fuelActual": 550.0,
       "fuelAdded": 0
     },
     {
@@ -6752,10 +6768,26 @@
     },
     {
       "date": "2026-11-18",
+      "dg": "DG5",
+      "runningHours": 186.44,
+      "fuelPercent": 35.0,
+      "fuelActual": 350.0,
+      "fuelAdded": 0
+    },
+    {
+      "date": "2026-11-18",
       "dg": "DG6",
       "runningHours": 313.5,
       "fuelPercent": 35.0,
       "fuelActual": 350.0,
+      "fuelAdded": 0
+    },
+    {
+      "date": "2026-11-19",
+      "dg": "DG1",
+      "runningHours": 312.7,
+      "fuelPercent": 50.0,
+      "fuelActual": 500.0,
       "fuelAdded": 0
     },
     {
@@ -6768,10 +6800,26 @@
     },
     {
       "date": "2026-11-19",
+      "dg": "DG3",
+      "runningHours": 308.5,
+      "fuelPercent": 30.0,
+      "fuelActual": 300.0,
+      "fuelAdded": 0
+    },
+    {
+      "date": "2026-11-19",
       "dg": "DG4",
       "runningHours": 152.51,
       "fuelPercent": 65.0,
       "fuelActual": 650.0,
+      "fuelAdded": 0
+    },
+    {
+      "date": "2026-11-19",
+      "dg": "DG5",
+      "runningHours": 187.23,
+      "fuelPercent": 35.0,
+      "fuelActual": 350.0,
       "fuelAdded": 0
     },
     {
@@ -6784,10 +6832,26 @@
     },
     {
       "date": "2026-11-20",
+      "dg": "DG1",
+      "runningHours": 314.6,
+      "fuelPercent": 45.0,
+      "fuelActual": 450.0,
+      "fuelAdded": 0
+    },
+    {
+      "date": "2026-11-20",
       "dg": "DG2",
       "runningHours": 191.2,
       "fuelPercent": 85.0,
       "fuelActual": 850.0,
+      "fuelAdded": 0
+    },
+    {
+      "date": "2026-11-20",
+      "dg": "DG3",
+      "runningHours": 310.39,
+      "fuelPercent": 35.0,
+      "fuelActual": 350.0,
       "fuelAdded": 0
     },
     {
@@ -6800,6 +6864,110 @@
     },
     {
       "date": "2026-11-20",
+      "dg": "DG5",
+      "runningHours": 189.12,
+      "fuelPercent": 25.0,
+      "fuelActual": 250.0,
+      "fuelAdded": 0
+    },
+    {
+      "date": "2026-11-20",
+      "dg": "DG6",
+      "runningHours": 313.5,
+      "fuelPercent": 35.0,
+      "fuelActual": 350.0,
+      "fuelAdded": 0
+    },
+    {
+      "date": "2026-11-21",
+      "dg": "DG1",
+      "runningHours": 316.54,
+      "fuelPercent": 30.0,
+      "fuelActual": 300.0,
+      "fuelAdded": 0
+    },
+    {
+      "date": "2026-11-21",
+      "dg": "DG2",
+      "runningHours": 191.2,
+      "fuelPercent": 85.0,
+      "fuelActual": 850.0,
+      "fuelAdded": 0
+    },
+    {
+      "date": "2026-11-21",
+      "dg": "DG3",
+      "runningHours": 311.57,
+      "fuelPercent": 10.0,
+      "fuelActual": 100.0,
+      "fuelAdded": 150.0
+    },
+    {
+      "date": "2026-11-21",
+      "dg": "DG4",
+      "runningHours": 152.51,
+      "fuelPercent": 65.0,
+      "fuelActual": 650.0,
+      "fuelAdded": 0
+    },
+    {
+      "date": "2026-11-21",
+      "dg": "DG5",
+      "runningHours": 192.1,
+      "fuelPercent": 10.0,
+      "fuelActual": 100.0,
+      "fuelAdded": 100.0
+    },
+    {
+      "date": "2026-11-21",
+      "dg": "DG6",
+      "runningHours": 313.5,
+      "fuelPercent": 35.0,
+      "fuelActual": 350.0,
+      "fuelAdded": 0
+    },
+    {
+      "date": "2026-11-22",
+      "dg": "DG1",
+      "runningHours": 317.54,
+      "fuelPercent": 25.0,
+      "fuelActual": 250.0,
+      "fuelAdded": 0
+    },
+    {
+      "date": "2026-11-22",
+      "dg": "DG2",
+      "runningHours": 191.2,
+      "fuelPercent": 85.0,
+      "fuelActual": 850.0,
+      "fuelAdded": 0
+    },
+    {
+      "date": "2026-11-22",
+      "dg": "DG3",
+      "runningHours": 312.56,
+      "fuelPercent": 80.0,
+      "fuelActual": 800.0,
+      "fuelAdded": 0
+    },
+    {
+      "date": "2026-11-22",
+      "dg": "DG4",
+      "runningHours": 152.51,
+      "fuelPercent": 65.0,
+      "fuelActual": 650.0,
+      "fuelAdded": 0
+    },
+    {
+      "date": "2026-11-22",
+      "dg": "DG5",
+      "runningHours": 193.0,
+      "fuelPercent": 20.0,
+      "fuelActual": 200.0,
+      "fuelAdded": 0
+    },
+    {
+      "date": "2026-11-22",
       "dg": "DG6",
       "runningHours": 313.5,
       "fuelPercent": 35.0,
